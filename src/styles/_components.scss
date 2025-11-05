@@ -1,0 +1,7 @@
+@use './variables' as v;  // gán namespace 'v'
+
+.button {
+  &-primary { background: v.$primary-color; }
+  &-success { background: v.$success-color; }
+  &-error   { background: v.$error-color; }
+}
